@@ -2,9 +2,9 @@
 2. Add Modules you will be hosting (Id recommend naming them Combat 1, Combat 2 and so on to better organize)
 3. Host Modules
 4. Pick the Module you just completed and press (Set Results)
-4.1 Pick the right Attendee and fill out the Fields
-4.2 If a Save-Button is visible press it!
-5. Close the Popup-Fields and watch the Results be calculated in the right field.
+5. Pick the right Attendee and fill out the Fields
+6. If a Save-Button is visible press it!
+7. Close the Popup-Fields and watch the Results be calculated in the right field.
 
 To Reset everything:
 
