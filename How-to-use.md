@@ -15,7 +15,7 @@
 5. Pick the right Attendee and fill out the Fields
 ![image](https://user-images.githubusercontent.com/22278666/165741573-df5fa425-0a5e-4edc-95a5-abc6738237f6.png)
 
-6. If a Save-Button is visible press it!
+6. If a Save-Button is visible press it
 ![image](https://user-images.githubusercontent.com/22278666/165741595-2e0dc1af-6b7a-4225-8ef1-6eaf3a505a99.png)
 
 7. Close the Popup-Fields and watch the Results be calculated in the right field.
